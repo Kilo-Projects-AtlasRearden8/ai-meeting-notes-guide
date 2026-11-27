@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Prompts - AI Meeting Notes Guide</title>
+<style>
+  body { font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; line-height: 1.6; color: #1a1a1a; max-width: 760px; margin: 0 auto; padding: 16px; background: #ffffff; }
+  header { border-bottom: 2px solid #cbd5e1; padding-bottom: 12px; margin-bottom: 24px; }
+  h1 { font-size: 1.5rem; margin: 0 0 8px 0; }
+  .credit { color: #475569; font-size: 0.9rem; }
+  nav a { color: #2563eb; text-decoration: none; margin-right: 16px; }
+  nav a:hover { text-decoration: underline; }
+  h2 { font-size: 1.25rem; margin-top: 24px; }
+  h3 { font-size: 1.1rem; margin-top: 18px; }
+  .prompt { border: 1px solid #e2e8f0; border-radius: 8px; padding: 14px; margin: 16px 0; background: #f8fafc; page-break-inside: avoid; }
+  .prompt h3 { margin-top: 0; border-bottom: 1px solid #e2e8f0; padding-bottom: 6px; }
+  pre { background: #ffffff; border: 1px solid #cbd5e1; border-radius: 6px; padding: 12px; overflow-x: auto; font-size: 0.9em; }
+  .copy-note { color: #475569; font-size: 0.9rem; font-style: italic; margin-bottom: 10px; }
+  footer { margin-top: 40px; padding-top: 16px; border-top: 1px solid #e2e8f0; color: #64748b; font-size: 0.85rem; }
+  .btn { display: inline-block; background: #2563eb; color: #fff; padding: 8px 14px; border-radius: 6px; text-decoration: none; margin-top: 8px; }
+  .btn:hover { background: #1d4ed8; }
+  @media print { .btn { display: none; } nav { display: none; } header { border-bottom: none; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>AI Prompts: Copy and Paste</h1>
+  <div class="credit">Prompts for minutes, decisions, action items, and cleanup &bull; Credit: Asdale Dynamics, LLC</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="privacy.html">Privacy &amp; Safety</a>
+    <a href="templates.html">Templates</a>
+    <a href="prompts.html">AI Prompts</a>
+  </nav>
+</header>
+
+<main>
+  <p>Copy the text inside each box, paste it into your AI tool along with your meeting transcript, and read the results carefully before saving.</p>
+
+  <div class="prompt">
+    <h3>Prompt A: Turn transcript into minutes</h3>
+    <p class="copy-note">Use this for your first meeting.</p>
+    <pre>You are a careful meeting secretary. I am going to paste a meeting transcript. Please produce clean meeting minutes with these sections:
+
+1. Meeting header (date, group, time, chair, secretary if known)
+2. Attendees (list names only)
+3. Decisions made (what was decided, who proposed it, vote result if stated)
+4. Action items (task, owner, due date)
+5. Next meeting (date and location if mentioned)
+
+Instructions:
+- Do not invent names, dates, or decisions that are not in the transcript.
+- If something is unclear, mark it [UNCLEAR] instead of guessing.
+- Do not include phone numbers, addresses, payment amounts, health details, or other private member information.
+- Keep the language plain and easy to read.
+
+Here is the transcript:
+&lt;&lt;PASTE YOUR TRANSCRIPT HERE&gt;&gt;</pre>
+  </div>
+
+  <div class="prompt">
+    <h3>Prompt B: Extract decisions only</h3>
+    <pre>I am going to paste a meeting transcript. Please list every decision that was made during the meeting. For each decision, include:
+
+- What was decided
+- Who proposed it (only if clearly stated)
+- How it was decided (vote, consensus, chair decision — only if clearly stated)
+
+Format as a simple bulleted list. Do not invent anything. If a decision is not clearly stated, mark it [UNCLEAR].
+
+Here is the transcript:
+&lt;&lt;PASTE YOUR TRANSCRIPT HERE&gt;&gt;</pre>
+  </div>
+
+  <div class="prompt">
+    <h3>Prompt C: Extract action items only</h3>
+    <pre>I am going to paste a meeting transcript. Please list every action item (task someone agreed to do). For each action item, include:
+
+- The task
+- Who owns it (only if clearly stated)
+- When it is due (only if clearly stated)
+
+Format as a simple table: Task | Owner | Due date. Do not invent anything. Mark missing owner or due date as [NOT STATED].
+
+Here is the transcript:
+&lt;&lt;PASTE YOUR TRANSCRIPT HERE&gt;&gt;</pre>
+  </div>
+
+  <div class="prompt">
+    <h3>Prompt D: Clean up rough notes</h3>
+    <pre>I am going to paste rough, handwritten-style meeting notes. Please turn them into clean, organized minutes with:
+
+- Decisions made
+- Action items with owners and due dates
+- Follow-up items for the next meeting
+
+Do not invent details. Mark anything unclear as [UNCLEAR]. Do not include phone numbers, addresses, or private member information.
+
+Here are my notes:
+&lt;&lt;PASTE YOUR NOTES HERE&gt;&gt;</pre>
+  </div>
+
+  <div class="prompt">
+    <h3>Prompt E: Privacy check</h3>
+    <pre>I am going to paste draft meeting minutes. Please check them for private information that should not be shared publicly, such as:
+
+- Member phone numbers, email addresses, or home addresses
+- Payment amounts or financial details
+- Health information or accommodations
+- Social Security numbers or IDs
+
+For anything you find, suggest a safer way to phrase it (for example, replace a name with "a member").
+
+Here are the draft minutes:
+&lt;&lt;PASTE YOUR DRAFT MINUTES HERE&gt;&gt;</pre>
+  </div>
+
+  <h3>How to use</h3>
+  <ol>
+    <li>Copy a prompt from this page.</li>
+    <li>Paste it into your AI tool.</li>
+    <li>Paste your transcript or notes where it says &lt;&lt;PASTE ... HERE&gt;&gt;.</li>
+    <li>Read the AI's output carefully. Fix mistakes before saving or sharing.</li>
+    <li>Save the final minutes to your meeting folder.</li>
+  </ol>
+
+  <p>Never paste phone numbers, addresses, payment details, or health information into a public AI bot. See <a href="privacy.html">the privacy rules</a>.</p>
+
+  <p><a href="index.html" class="btn">Back to home</a></p>
+</main>
+
+<footer>
+  Credit: Asdale Dynamics, LLC &bull; Education only, not medical or legal advice
+</footer>
+</body>
+</html>

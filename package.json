@@ -1,0 +1,9 @@
+{
+  "name": "ai-meeting-notes-guide",
+  "version": "1.0.0",
+  "description": "Beginner manual for small teams and volunteer boards taking meeting notes with AI — capturing decisions, action items, and keeping private info out of public bots. Credit: Asdale Dynamics, LLC",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test"
+  }
+}
